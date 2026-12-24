@@ -51,6 +51,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - [Building This Blog: MDX on Next.js App Router, No CMS](https://lakshitrajput.co.in/blog/building-this-blog-nextjs-mdx)
+- [Phases of Event in JavaScript: Capturing, Target, and Bubbling](https://lakshitrajput.co.in/blog/phases-of-event-in-javascript)
+- [Collect Data from an HTML Form Directly into Google Sheets](https://lakshitrajput.co.in/blog/html-form-to-google-sheets)
+- [innerText vs innerHTML vs textContent in JavaScript](https://lakshitrajput.co.in/blog/innertext-vs-innerhtml-vs-textcontent)
+- [append&lpar;&rpar; vs appendChild&lpar;&rpar; in JavaScript](https://lakshitrajput.co.in/blog/append-vs-appendchild-javascript)
 <!-- BLOG-POST-LIST:END -->
 
 ---
