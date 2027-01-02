@@ -50,11 +50,11 @@
 <h3><img src="https://img.icons8.com/ios-filled/24/0e75b6/new-post.png" alt="Blog" align="center" /> Latest Blog Posts</h3>
 
 <!-- BLOG-POST-LIST:START -->
+- [Case Study: RuDo Wealth, from PHP to Node.js](https://lakshitrajput.co.in/blog/rudo-wealth-case-study)
+- [Case Study: HRP Pulse, AI Reports for Hotel Owners](https://lakshitrajput.co.in/blog/hrp-pulse-case-study)
+- [Case Study: Revly.io, a Faster Data Product](https://lakshitrajput.co.in/blog/revly-case-study)
 - [Case Study: MAAI, a Nanny Booking Platform for Mumbai](https://lakshitrajput.co.in/blog/maai-case-study)
 - [Building This Blog: MDX on Next.js App Router, No CMS](https://lakshitrajput.co.in/blog/building-this-blog-nextjs-mdx)
-- [Phases of Event in JavaScript: Capturing, Target, and Bubbling](https://lakshitrajput.co.in/blog/phases-of-event-in-javascript)
-- [Collect Data from an HTML Form Directly into Google Sheets](https://lakshitrajput.co.in/blog/html-form-to-google-sheets)
-- [innerText vs innerHTML vs textContent in JavaScript](https://lakshitrajput.co.in/blog/innertext-vs-innerhtml-vs-textcontent)
 <!-- BLOG-POST-LIST:END -->
 
 ---
